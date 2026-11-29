@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T12:20:56Z",
+  "generated": "2026-11-29T20:44:08Z",
   "days": 3,
-  "total": 96,
+  "total": 102,
   "by_region": {
     "Ica": 16,
     "La Libertad": 12,
@@ -13,21 +13,21 @@
     "Lambayeque": 5,
     "Apur\u00edmac": 5,
     "Lima": 4,
+    "Cusco": 3,
     "Ancash": 3,
-    "Cusco": 2,
     "Ucayali": 2,
     "Huancavelica": 1,
     "Arequipa": 1
   },
   "goes": {
-    "total": 6,
+    "total": 11,
     "corroborated": 3
   },
   "sources": [
     {
       "day": "20261129",
       "ok": true,
-      "peru_rows": 6
+      "peru_rows": 12
     },
     {
       "day": "20261128",
