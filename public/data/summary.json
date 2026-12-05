@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T09:16:39Z",
+  "generated": "2026-12-05T18:13:31Z",
   "days": 3,
-  "total": 113,
+  "total": 115,
   "by_region": {
     "La Libertad": 26,
     "Amazonas": 11,
@@ -12,12 +12,12 @@
     "Hu\u00e1nuco": 5,
     "Cajamarca": 5,
     "Cusco": 5,
+    "Arequipa": 4,
     "Ancash": 4,
     "Lambayeque": 4,
     "Apur\u00edmac": 3,
     "San Mart\u00edn": 3,
     "Ayacucho": 3,
-    "Arequipa": 2,
     "Huancavelica": 2,
     "Puno": 1,
     "Ucayali": 1
@@ -30,7 +30,7 @@
     {
       "day": "20261205",
       "ok": true,
-      "peru_rows": 0
+      "peru_rows": 2
     },
     {
       "day": "20261204",
