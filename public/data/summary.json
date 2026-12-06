@@ -1,46 +1,40 @@
 {
-  "generated": "2026-12-05T18:13:31Z",
+  "generated": "2026-12-06T00:18:42Z",
   "days": 3,
-  "total": 115,
+  "total": 36,
   "by_region": {
-    "La Libertad": 26,
-    "Amazonas": 11,
-    "Ica": 10,
-    "Jun\u00edn": 9,
-    "Lima": 7,
-    "Loreto": 6,
-    "Hu\u00e1nuco": 5,
-    "Cajamarca": 5,
-    "Cusco": 5,
+    "La Libertad": 13,
     "Arequipa": 4,
-    "Ancash": 4,
-    "Lambayeque": 4,
-    "Apur\u00edmac": 3,
-    "San Mart\u00edn": 3,
-    "Ayacucho": 3,
+    "Jun\u00edn": 3,
+    "Cusco": 3,
+    "Moquegua": 2,
+    "Lima": 2,
+    "Puno": 2,
     "Huancavelica": 2,
-    "Puno": 1,
-    "Ucayali": 1
+    "Ica": 1,
+    "Hu\u00e1nuco": 1,
+    "Cajamarca": 1,
+    "Loreto": 1
   },
   "goes": {
-    "total": 6,
+    "total": 1,
     "corroborated": 0
   },
   "sources": [
     {
+      "day": "20261206",
+      "ok": true,
+      "peru_rows": 0
+    },
+    {
       "day": "20261205",
       "ok": true,
-      "peru_rows": 2
+      "peru_rows": 16
     },
     {
       "day": "20261204",
       "ok": true,
       "peru_rows": 20
-    },
-    {
-      "day": "20261203",
-      "ok": true,
-      "peru_rows": 93
     }
   ]
 }
