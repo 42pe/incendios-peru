@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-08T03:50:58Z",
+  "generated": "2026-12-08T14:57:31Z",
   "days": 3,
-  "total": 179,
+  "total": 183,
   "by_region": {
     "Amazonas": 22,
     "Ayacucho": 22,
+    "Lima": 15,
     "Cajamarca": 15,
-    "Lima": 14,
     "San Mart\u00edn": 13,
+    "Arequipa": 10,
     "Ucayali": 10,
     "Jun\u00edn": 10,
     "Ica": 8,
     "Moquegua": 8,
-    "Arequipa": 7,
     "Huancavelica": 7,
     "La Libertad": 6,
     "Loreto": 5,
@@ -30,7 +30,7 @@
     {
       "day": "20261208",
       "ok": true,
-      "peru_rows": 0
+      "peru_rows": 4
     },
     {
       "day": "20261207",
