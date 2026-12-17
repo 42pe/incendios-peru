@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17T15:33:02Z",
+  "generated": "2026-12-17T20:04:06Z",
   "days": 3,
-  "total": 480,
+  "total": 487,
   "by_region": {
     "San Mart\u00edn": 77,
     "Ucayali": 69,
@@ -25,14 +25,14 @@
     "Cajamarca": 1
   },
   "goes": {
-    "total": 55,
-    "corroborated": 40
+    "total": 62,
+    "corroborated": 41
   },
   "sources": [
     {
       "day": "20261217",
       "ok": true,
-      "peru_rows": 16
+      "peru_rows": 23
     },
     {
       "day": "20261216",
