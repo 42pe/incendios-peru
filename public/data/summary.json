@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-18T08:55:06Z",
+  "generated": "2026-12-18T15:26:53Z",
   "days": 3,
-  "total": 412,
+  "total": 416,
   "by_region": {
     "San Mart\u00edn": 55,
     "Arequipa": 49,
     "Huancavelica": 46,
     "Ucayali": 40,
-    "Ayacucho": 33,
+    "Ayacucho": 34,
     "Lima": 20,
     "Apur\u00edmac": 19,
     "Hu\u00e1nuco": 19,
     "Puno": 18,
-    "Loreto": 14,
+    "Loreto": 15,
     "Jun\u00edn": 13,
-    "Cusco": 8,
+    "Cusco": 10,
     "Moquegua": 5,
     "La Libertad": 4,
     "Ancash": 3,
@@ -31,7 +31,7 @@
     {
       "day": "20261218",
       "ok": true,
-      "peru_rows": 3
+      "peru_rows": 7
     },
     {
       "day": "20261217",
