@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18T15:26:53Z",
+  "generated": "2026-12-18T19:54:26Z",
   "days": 3,
-  "total": 416,
+  "total": 446,
   "by_region": {
     "San Mart\u00edn": 55,
     "Arequipa": 49,
@@ -24,14 +24,14 @@
     "Lambayeque": 1
   },
   "goes": {
-    "total": 59,
-    "corroborated": 55
+    "total": 89,
+    "corroborated": 56
   },
   "sources": [
     {
       "day": "20261218",
       "ok": true,
-      "peru_rows": 7
+      "peru_rows": 37
     },
     {
       "day": "20261217",
