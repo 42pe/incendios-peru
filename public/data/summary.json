@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-19T14:24:22Z",
+  "generated": "2026-12-19T18:37:51Z",
   "days": 3,
-  "total": 421,
+  "total": 459,
   "by_region": {
     "Ucayali": 94,
     "Ayacucho": 42,
@@ -24,14 +24,14 @@
     "Piura": 1
   },
   "goes": {
-    "total": 66,
-    "corroborated": 62
+    "total": 104,
+    "corroborated": 68
   },
   "sources": [
     {
       "day": "20261219",
       "ok": true,
-      "peru_rows": 21
+      "peru_rows": 59
     },
     {
       "day": "20261218",
