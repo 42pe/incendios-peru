@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-20T05:23:11Z",
+  "generated": "2026-12-20T10:57:17Z",
   "days": 3,
-  "total": 617,
+  "total": 618,
   "by_region": {
     "Ucayali": 104,
     "San Mart\u00edn": 50,
@@ -14,7 +14,7 @@
     "Jun\u00edn": 16,
     "Amazonas": 15,
     "Loreto": 13,
-    "Ica": 10,
+    "Ica": 11,
     "Cusco": 10,
     "La Libertad": 8,
     "Moquegua": 8,
@@ -31,7 +31,7 @@
     {
       "day": "20261220",
       "ok": true,
-      "peru_rows": 0
+      "peru_rows": 1
     },
     {
       "day": "20261219",
