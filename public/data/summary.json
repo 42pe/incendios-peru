@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-20T00:11:36Z",
+  "generated": "2026-12-20T05:23:11Z",
   "days": 3,
-  "total": 614,
+  "total": 617,
   "by_region": {
     "Ucayali": 104,
     "San Mart\u00edn": 50,
@@ -16,16 +16,16 @@
     "Loreto": 13,
     "Ica": 10,
     "Cusco": 10,
+    "La Libertad": 8,
     "Moquegua": 8,
     "Cajamarca": 7,
     "Ancash": 7,
     "Apur\u00edmac": 5,
-    "La Libertad": 5,
     "Madre de Dios": 2
   },
   "goes": {
     "total": 206,
-    "corroborated": 68
+    "corroborated": 69
   },
   "sources": [
     {
@@ -36,7 +36,7 @@
     {
       "day": "20261219",
       "ok": true,
-      "peru_rows": 342
+      "peru_rows": 345
     },
     {
       "day": "20261218",
