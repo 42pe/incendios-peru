@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-20T15:54:55Z",
+  "generated": "2026-12-20T19:39:48Z",
   "days": 3,
-  "total": 618,
+  "total": 662,
   "by_region": {
     "Ucayali": 104,
     "San Mart\u00edn": 50,
@@ -24,14 +24,14 @@
     "Madre de Dios": 2
   },
   "goes": {
-    "total": 206,
+    "total": 250,
     "corroborated": 69
   },
   "sources": [
     {
       "day": "20261220",
       "ok": true,
-      "peru_rows": 1
+      "peru_rows": 45
     },
     {
       "day": "20261219",
