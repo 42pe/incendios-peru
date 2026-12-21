@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21T01:38:24Z",
+  "generated": "2026-12-21T07:58:08Z",
   "days": 3,
-  "total": 455,
+  "total": 456,
   "by_region": {
     "Puno": 58,
     "Ucayali": 30,
@@ -9,9 +9,9 @@
     "Arequipa": 22,
     "Lima": 17,
     "Huancavelica": 15,
+    "Loreto": 11,
     "La Libertad": 11,
     "Ica": 11,
-    "Loreto": 10,
     "Amazonas": 10,
     "Cusco": 9,
     "Cajamarca": 8,
@@ -35,7 +35,7 @@
     {
       "day": "20261220",
       "ok": true,
-      "peru_rows": 110
+      "peru_rows": 111
     },
     {
       "day": "20261219",
