@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-22T04:26:52Z",
+  "generated": "2026-12-22T11:53:46Z",
   "days": 3,
-  "total": 244,
+  "total": 247,
   "by_region": {
+    "Cusco": 36,
     "Puno": 35,
-    "Cusco": 34,
-    "Huancavelica": 18,
+    "Huancavelica": 19,
     "Jun\u00edn": 14,
     "Ucayali": 10,
     "Ayacucho": 9,
@@ -20,13 +20,13 @@
   },
   "goes": {
     "total": 88,
-    "corroborated": 31
+    "corroborated": 32
   },
   "sources": [
     {
       "day": "20261222",
       "ok": true,
-      "peru_rows": 1
+      "peru_rows": 4
     },
     {
       "day": "20261221",
