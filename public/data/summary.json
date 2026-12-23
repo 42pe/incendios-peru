@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-23T10:35:22Z",
+  "generated": "2026-12-23T17:38:34Z",
   "days": 3,
-  "total": 211,
+  "total": 214,
   "by_region": {
     "Cusco": 37,
-    "Ucayali": 24,
+    "Ucayali": 25,
     "Huancavelica": 22,
     "Puno": 13,
     "Jun\u00edn": 12,
@@ -21,14 +21,14 @@
     "Cajamarca": 1
   },
   "goes": {
-    "total": 60,
+    "total": 62,
     "corroborated": 33
   },
   "sources": [
     {
       "day": "20261223",
       "ok": true,
-      "peru_rows": 3
+      "peru_rows": 6
     },
     {
       "day": "20261222",
