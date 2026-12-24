@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-24T09:32:13Z",
+  "generated": "2026-12-24T16:53:10Z",
   "days": 3,
-  "total": 191,
+  "total": 196,
   "by_region": {
-    "Ucayali": 29,
-    "La Libertad": 9,
+    "Ucayali": 32,
+    "La Libertad": 11,
     "Hu\u00e1nuco": 9,
     "Huancavelica": 9,
     "Cusco": 8,
@@ -25,13 +25,13 @@
   },
   "goes": {
     "total": 81,
-    "corroborated": 2
+    "corroborated": 4
   },
   "sources": [
     {
       "day": "20261224",
       "ok": true,
-      "peru_rows": 0
+      "peru_rows": 5
     },
     {
       "day": "20261223",
