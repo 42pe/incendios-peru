@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24T16:53:10Z",
+  "generated": "2026-12-24T21:41:45Z",
   "days": 3,
-  "total": 196,
+  "total": 213,
   "by_region": {
     "Ucayali": 32,
     "La Libertad": 11,
@@ -24,14 +24,14 @@
     "Jun\u00edn": 1
   },
   "goes": {
-    "total": 81,
+    "total": 98,
     "corroborated": 4
   },
   "sources": [
     {
       "day": "20261224",
       "ok": true,
-      "peru_rows": 5
+      "peru_rows": 22
     },
     {
       "day": "20261223",
