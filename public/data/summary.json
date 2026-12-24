@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-23T22:19:02Z",
+  "generated": "2026-12-24T02:48:00Z",
   "days": 3,
-  "total": 316,
+  "total": 187,
   "by_region": {
-    "Cusco": 39,
-    "Ucayali": 36,
-    "Huancavelica": 22,
-    "Apur\u00edmac": 13,
-    "Puno": 13,
-    "Jun\u00edn": 12,
+    "Ucayali": 28,
     "Hu\u00e1nuco": 9,
-    "La Libertad": 8,
+    "Huancavelica": 9,
+    "Cusco": 8,
     "San Mart\u00edn": 7,
-    "Ayacucho": 7,
+    "La Libertad": 7,
     "Loreto": 6,
-    "Lima": 6,
-    "Ancash": 5,
+    "Apur\u00edmac": 6,
+    "Ica": 5,
+    "Puno": 4,
+    "Lima": 3,
     "Madre de Dios": 3,
     "Cajamarca": 3,
-    "Ica": 3,
     "Arequipa": 3,
-    "Pasco": 1
+    "Ancash": 2,
+    "Pasco": 1,
+    "Ayacucho": 1,
+    "Jun\u00edn": 1
   },
   "goes": {
-    "total": 120,
-    "corroborated": 33
+    "total": 81,
+    "corroborated": 2
   },
   "sources": [
     {
+      "day": "20261224",
+      "ok": true,
+      "peru_rows": 0
+    },
+    {
       "day": "20261223",
       "ok": true,
-      "peru_rows": 108
+      "peru_rows": 111
     },
     {
       "day": "20261222",
       "ok": true,
       "peru_rows": 76
-    },
-    {
-      "day": "20261221",
-      "ok": true,
-      "peru_rows": 132
     }
   ]
 }
