@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-25T08:19:45Z",
+  "generated": "2026-12-25T15:51:05Z",
   "days": 3,
-  "total": 237,
+  "total": 239,
   "by_region": {
     "Ucayali": 41,
     "Loreto": 14,
+    "La Libertad": 13,
     "San Mart\u00edn": 13,
     "Madre de Dios": 12,
-    "La Libertad": 11,
     "Puno": 11,
     "Hu\u00e1nuco": 10,
     "Pasco": 8,
@@ -31,7 +31,7 @@
     {
       "day": "20261225",
       "ok": true,
-      "peru_rows": 0
+      "peru_rows": 2
     },
     {
       "day": "20261224",
