@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25T15:51:05Z",
+  "generated": "2026-12-25T20:57:14Z",
   "days": 3,
-  "total": 239,
+  "total": 253,
   "by_region": {
     "Ucayali": 41,
     "Loreto": 14,
@@ -24,14 +24,14 @@
     "Piura": 1
   },
   "goes": {
-    "total": 77,
+    "total": 91,
     "corroborated": 7
   },
   "sources": [
     {
       "day": "20261225",
       "ok": true,
-      "peru_rows": 2
+      "peru_rows": 16
     },
     {
       "day": "20261224",
