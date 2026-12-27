@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T19:14:41Z",
+  "generated": "2026-12-27T23:00:19Z",
   "days": 3,
-  "total": 316,
+  "total": 412,
   "by_region": {
-    "Cajamarca": 30,
+    "Cajamarca": 52,
+    "Amazonas": 33,
     "San Mart\u00edn": 28,
-    "Amazonas": 21,
-    "La Libertad": 16,
+    "La Libertad": 23,
     "Jun\u00edn": 13,
     "Loreto": 12,
     "Ucayali": 7,
@@ -14,23 +14,23 @@
     "Puno": 6,
     "Lima": 4,
     "Arequipa": 4,
+    "Ancash": 3,
     "Ica": 3,
     "Lambayeque": 3,
+    "Hu\u00e1nuco": 2,
     "Cusco": 2,
     "Piura": 1,
-    "Ancash": 1,
-    "Hu\u00e1nuco": 1,
     "Ayacucho": 1
   },
   "goes": {
-    "total": 157,
-    "corroborated": 10
+    "total": 209,
+    "corroborated": 20
   },
   "sources": [
     {
       "day": "20261227",
       "ok": true,
-      "peru_rows": 37
+      "peru_rows": 133
     },
     {
       "day": "20261226",
