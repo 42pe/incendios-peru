@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-27T14:53:27Z",
+  "generated": "2026-12-27T19:14:41Z",
   "days": 3,
-  "total": 282,
+  "total": 316,
   "by_region": {
     "Cajamarca": 30,
     "San Mart\u00edn": 28,
@@ -23,14 +23,14 @@
     "Ayacucho": 1
   },
   "goes": {
-    "total": 123,
-    "corroborated": 6
+    "total": 157,
+    "corroborated": 10
   },
   "sources": [
     {
       "day": "20261227",
       "ok": true,
-      "peru_rows": 3
+      "peru_rows": 37
     },
     {
       "day": "20261226",
