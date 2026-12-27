@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-27T07:52:33Z",
+  "generated": "2026-12-27T14:53:27Z",
   "days": 3,
-  "total": 279,
+  "total": 282,
   "by_region": {
     "Cajamarca": 30,
     "San Mart\u00edn": 28,
@@ -10,13 +10,13 @@
     "Jun\u00edn": 13,
     "Loreto": 12,
     "Ucayali": 7,
+    "Madre de Dios": 6,
     "Puno": 6,
     "Lima": 4,
     "Arequipa": 4,
-    "Madre de Dios": 4,
+    "Ica": 3,
     "Lambayeque": 3,
     "Cusco": 2,
-    "Ica": 2,
     "Piura": 1,
     "Ancash": 1,
     "Hu\u00e1nuco": 1,
@@ -30,7 +30,7 @@
     {
       "day": "20261227",
       "ok": true,
-      "peru_rows": 0
+      "peru_rows": 3
     },
     {
       "day": "20261226",
