@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28T10:29:01Z",
+  "generated": "2026-12-28T20:58:25Z",
   "days": 3,
-  "total": 333,
+  "total": 337,
   "by_region": {
     "Cajamarca": 47,
     "Amazonas": 33,
@@ -21,14 +21,14 @@
     "Arequipa": 1
   },
   "goes": {
-    "total": 189,
+    "total": 193,
     "corroborated": 20
   },
   "sources": [
     {
       "day": "20261228",
       "ok": true,
-      "peru_rows": 0
+      "peru_rows": 4
     },
     {
       "day": "20261227",
