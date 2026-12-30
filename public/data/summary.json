@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T00:01:42Z",
+  "generated": "2026-12-30T06:54:22Z",
   "days": 3,
   "total": 10,
   "by_region": {
@@ -15,8 +15,8 @@
   "sources": [
     {
       "day": "20261230",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "peru_rows": 0
     },
     {
       "day": "20261229",
