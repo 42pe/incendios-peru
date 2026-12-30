@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30T14:45:12Z",
+  "generated": "2026-12-30T20:56:43Z",
   "days": 3,
-  "total": 11,
+  "total": 16,
   "by_region": {
     "La Libertad": 2,
     "Puno": 2,
@@ -10,14 +10,14 @@
     "Arequipa": 1
   },
   "goes": {
-    "total": 4,
+    "total": 9,
     "corroborated": 0
   },
   "sources": [
     {
       "day": "20261230",
       "ok": true,
-      "peru_rows": 1
+      "peru_rows": 6
     },
     {
       "day": "20261229",
