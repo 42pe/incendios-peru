@@ -1,10 +1,11 @@
 {
-  "generated": "2026-12-30T06:54:22Z",
+  "generated": "2026-12-30T14:45:12Z",
   "days": 3,
-  "total": 10,
+  "total": 11,
   "by_region": {
     "La Libertad": 2,
     "Puno": 2,
+    "Ica": 1,
     "Amazonas": 1,
     "Arequipa": 1
   },
@@ -16,7 +17,7 @@
     {
       "day": "20261230",
       "ok": true,
-      "peru_rows": 0
+      "peru_rows": 1
     },
     {
       "day": "20261229",
