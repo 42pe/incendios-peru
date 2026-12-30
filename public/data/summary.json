@@ -1,37 +1,32 @@
 {
-  "generated": "2026-12-29T18:57:24Z",
+  "generated": "2026-12-30T00:01:42Z",
   "days": 3,
-  "total": 142,
+  "total": 10,
   "by_region": {
-    "Cajamarca": 22,
-    "Amazonas": 13,
-    "La Libertad": 8,
+    "La Libertad": 2,
     "Puno": 2,
-    "Ancash": 2,
-    "Madre de Dios": 2,
-    "Arequipa": 1,
-    "Hu\u00e1nuco": 1,
-    "Ica": 1
+    "Amazonas": 1,
+    "Arequipa": 1
   },
   "goes": {
-    "total": 90,
-    "corroborated": 7
+    "total": 4,
+    "corroborated": 0
   },
   "sources": [
     {
+      "day": "20261230",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "day": "20261229",
       "ok": true,
-      "peru_rows": 1
+      "peru_rows": 2
     },
     {
       "day": "20261228",
       "ok": true,
       "peru_rows": 8
-    },
-    {
-      "day": "20261227",
-      "ok": true,
-      "peru_rows": 133
     }
   ]
 }
