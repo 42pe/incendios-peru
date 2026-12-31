@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-31T08:08:58Z",
+  "generated": "2026-12-31T16:33:52Z",
   "days": 3,
-  "total": 23,
+  "total": 24,
   "by_region": {
     "San Mart\u00edn": 6,
     "La Libertad": 4,
-    "Arequipa": 2,
+    "Arequipa": 3,
     "Ica": 2,
     "Cajamarca": 1,
     "Lima": 1,
@@ -20,7 +20,7 @@
     {
       "day": "20261231",
       "ok": true,
-      "peru_rows": 1
+      "peru_rows": 2
     },
     {
       "day": "20261230",
