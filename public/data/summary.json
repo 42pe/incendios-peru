@@ -1,29 +1,31 @@
 {
-  "generated": "2027-01-01T23:53:52Z",
+  "generated": "2027-01-02T03:45:35Z",
   "days": 3,
-  "total": 53,
+  "total": 33,
   "by_region": {
-    "San Mart\u00edn": 12,
-    "Arequipa": 10,
-    "Ancash": 7,
-    "Ica": 4,
-    "Cajamarca": 3,
+    "Arequipa": 9,
+    "Ancash": 6,
+    "San Mart\u00edn": 6,
+    "Cajamarca": 2,
     "Amazonas": 2,
-    "La Libertad": 2,
+    "Ica": 2,
     "Hu\u00e1nuco": 1,
     "Puno": 1,
     "Ayacucho": 1,
     "Tacna": 1,
     "Ucayali": 1,
-    "Apur\u00edmac": 1,
-    "Lima": 1,
-    "Cusco": 1
+    "Apur\u00edmac": 1
   },
   "goes": {
-    "total": 5,
+    "total": 0,
     "corroborated": 0
   },
   "sources": [
+    {
+      "day": "20270102",
+      "ok": true,
+      "peru_rows": 0
+    },
     {
       "day": "20270101",
       "ok": true,
@@ -33,11 +35,6 @@
       "day": "20261231",
       "ok": true,
       "peru_rows": 19
-    },
-    {
-      "day": "20261230",
-      "ok": true,
-      "peru_rows": 20
     }
   ]
 }
